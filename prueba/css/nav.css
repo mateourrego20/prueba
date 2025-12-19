@@ -1,0 +1,42 @@
+*{
+    text-decoration: none;
+
+}
+
+.con{
+    background-color: aqua;
+    border-radius: 20px;
+}
+.ab{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+.cd{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+
+.aa{
+    display: flex;
+    justify-content: space-around;
+}
+
+.boton1{
+    border-radius: 30px;
+    padding: 5px;
+    border-color: rgb(224, 140, 140);
+}
+
+.boton2{
+    border-radius: 30px;
+    padding: 5px;
+   background-color: rgb(12, 192, 42);
+   border-color: rgb(16, 187, 10);
+}
+

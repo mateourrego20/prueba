@@ -1,0 +1,85 @@
+h6{
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+}
+h5{
+    display: flex;
+    align-items: flex-start;
+    color: rgb(9, 255, 0);
+    font-size: 50px;
+    font-size: 700;
+
+}
+.img{
+    border-radius: 20px;
+}
+
+.centro{
+    display: flex;
+    justify-content: center;
+}
+
+.boton3{
+    padding: 20px;
+    background-color: brown;
+    border-radius: 15px;
+    border-color: brown;
+}
+.tt{
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    color: rgb(49, 49, 49);
+    background-color: rgb(182, 182, 182);
+    border-radius:15px;
+}
+
+.rr{
+    display: flex;
+    justify-content: center;
+}
+
+.boton4{
+    padding: 20px;
+    background-color: rgb(16, 235, 27);
+    border-radius: 15px;
+    border-color: rgb(7, 231, 56);
+}
+
+.verde{
+    color: rgb(0, 250, 12);
+}
+
+.boton5{
+    padding: 20px;
+    background-color: rgb(16, 235, 27);
+    border-radius: 15px;
+    border-color: rgb(7, 231, 56);
+}
+.rrrr{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+
+}
+.rrr{
+    font-size: 50px;
+}
+
+.boton6{
+    background-color: rgb(94, 255, 0);
+    border-radius: 15px;
+    border-color: rgb(43, 255, 0);
+    padding: 20px;
+}
+
+.hola{
+    text-align: center;
+}
+
+.ultimo{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
